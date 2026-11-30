@@ -32,12 +32,9 @@ async function main() {
   const dayNum = g.day;
   const monthName = g.month.en;
   const year = g.year;
-  const hijriStr = `${h.day} ${h.month.en} ${h.year} AH`;
-
   console.log("");
   console.log(`  ${GREEN}${B}${weekday}${R}`);
   console.log(`  ${WHITE}${B}${dayNum}${R} ${D}${monthName} ${year}${R}`);
-  console.log(`  ${YELLOW}${D}${hijriStr}${R}`);
   console.log(`  ${D}┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄${R}`);
   console.log("");
 

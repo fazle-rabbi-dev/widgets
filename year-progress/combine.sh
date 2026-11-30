@@ -5,7 +5,7 @@
 LAT="24.75"
 LON="90.40"
 METHOD="1"
-BAR_WIDTH=12
+BAR_WIDTH=15
 CITY="Mymensingh"
 
 # --- Colors ---
@@ -49,3 +49,6 @@ echo -e "${TEAL}✺ ${WHITE}${SUNRISE}${TEAL}  ☾ ${WHITE}${SUNSET}${RESET}"
 
 # Bottom Line: Year Data
 echo -e "${TEAL}${YEAR} ${BAR} ${PROGRESS}%${RESET}"
+# Below: Day progress info
+LEFT=$((TOTAL_DAYS - TODAY))
+echo -e "\e[2;90mDay ${TODAY}/${TOTAL_DAYS} › ${LEFT} days left${RESET}"
